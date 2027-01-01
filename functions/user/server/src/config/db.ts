@@ -5,3 +5,6 @@ export const connectDatabase = async () => {
     await getPool().connect();
     logger.info("Database connection established.");
 }
+
+
+
